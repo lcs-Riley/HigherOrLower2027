@@ -12,11 +12,22 @@ struct ScoreboardView: View {
     // MARK: - Computed properties
 
     var body: some View {
-        VStack {
-
-            // Build the screen here.
-            Text("Challenge 4")
-
+        HStack(spacing: 60) {
+     
+            // The score: a word above a number.
+            VStack {
+                Text("Score")
+                Text("0")
+                    .font(.largeTitle)
+            }
+     
+            // The cards left: a word above a number.
+            VStack {
+                Text("Cards left")
+                Text("9")
+                    .font(.largeTitle)
+            }
+     
         }
         .frame(width: 400, height: 300)
     }
