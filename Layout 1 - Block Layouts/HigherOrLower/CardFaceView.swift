@@ -15,7 +15,7 @@ struct CardFaceView: View {
         VStack {
      
             // The card.
-            Text("7")
+            Text("7)")
                 .font(.system(size: 80))
                 .foregroundStyle(Color.black)
                 .frame(width: 120, height: 180)

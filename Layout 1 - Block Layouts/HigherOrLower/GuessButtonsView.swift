@@ -22,7 +22,7 @@ struct GuessButtonsView: View {
                 .buttonStyle(.borderedProminent)
      
                 Button("Lower") {
-                    // Nothing happens yet.
+                    //NOthing happended yet.
                 }
                 .buttonStyle(.borderedProminent)
             }
